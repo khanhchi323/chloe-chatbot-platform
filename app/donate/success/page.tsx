@@ -22,8 +22,8 @@ function DonateSuccessContent() {
   return (
     <div className="flex-1 flex items-center justify-center p-8 min-h-screen bg-gradient-to-br from-pink-50 to-rose-50">
       <div className="max-w-md w-full text-center space-y-6">
-        <div className="w-24 h-24 mx-auto bg-green-100 dark:bg-green-900/50 rounded-full flex items-center justify-center shadow-lg">
-          <CheckCircle className="w-16 h-16 text-green-600 dark:text-green-400" />
+        <div className="w-24 h-24 mx-auto bg-green-100 rounded-full flex items-center justify-center shadow-lg">
+          <CheckCircle className="w-16 h-16 text-green-600" />
         </div>
         <div className="space-y-2">
           <h2 className="text-3xl font-bold bg-gradient-to-r from-pink-600 to-rose-500 bg-clip-text text-transparent">
@@ -47,7 +47,7 @@ function DonateSuccessContent() {
             </div>
             <div className="flex justify-between">
               <span className="text-muted-foreground">Status</span>
-              <span className="font-semibold text-green-600 dark:text-green-400">
+              <span className="font-semibold text-green-600">
                 Confirmed
               </span>
             </div>

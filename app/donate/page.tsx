@@ -102,8 +102,8 @@ export default function DonatePage() {
     return (
       <div className="flex-1 flex items-center justify-center p-8">
         <div className="max-w-md w-full text-center space-y-6">
-          <div className="w-24 h-24 mx-auto bg-green-100 dark:bg-green-900/50 rounded-full flex items-center justify-center">
-            <CheckCircle className="w-16 h-16 text-green-600 dark:text-green-400" />
+          <div className="w-24 h-24 mx-auto bg-green-100 rounded-full flex items-center justify-center">
+            <CheckCircle className="w-16 h-16 text-green-600" />
           </div>
           <div className="space-y-2">
             <h2 className="text-3xl font-bold">Thank You!</h2>
@@ -122,7 +122,7 @@ export default function DonatePage() {
             </div>
             <div className="flex justify-between">
               <span className="text-muted-foreground">Status</span>
-              <span className="font-semibold text-green-600 dark:text-green-400">Confirmed</span>
+              <span className="font-semibold text-green-600">Confirmed</span>
             </div>
           </div>
           <button
@@ -140,7 +140,7 @@ export default function DonatePage() {
     <div className="flex-1 p-8 max-w-4xl mx-auto space-y-8">
       {/* Header */}
       <div className="text-center space-y-4">
-        <div className="inline-flex items-center gap-2 bg-pink-100 dark:bg-pink-900/30 text-pink-700 dark:text-pink-300 px-4 py-2 rounded-full text-sm font-medium">
+        <div className="inline-flex items-center gap-2 bg-pink-100 text-pink-700 px-4 py-2 rounded-full text-sm font-medium">
           <Heart className="w-4 h-4" />
           Support Chloe's Journey
         </div>
@@ -170,7 +170,7 @@ export default function DonatePage() {
                   className={`py-4 px-4 rounded-lg font-semibold transition-all ${
                     selectedAmount === amount
                       ? "bg-gradient-to-br from-pink-600 to-rose-500 text-white shadow-lg shadow-pink-500/30 scale-105 border-2 border-pink-500"
-                      : "bg-white text-pink-800 border-2 border-pink-200 dark:border-pink-800 hover:border-pink-400 dark:hover:border-pink-700 hover:shadow-md"
+                      : "bg-white text-pink-800 border-2 border-pink-200 hover:border-pink-400 hover:shadow-md"
                   }`}
                 >
                   ${amount}
@@ -436,8 +436,8 @@ export default function DonatePage() {
 
       {/* Error Message */}
       {error && (
-        <div className="max-w-md mx-auto bg-red-50 dark:bg-red-950/30 border border-red-200 dark:border-red-800 rounded-lg p-4">
-          <p className="text-sm text-red-800 dark:text-red-200">{error}</p>
+        <div className="max-w-md mx-auto bg-red-50 border border-red-200 rounded-lg p-4">
+          <p className="text-sm text-red-800">{error}</p>
         </div>
       )}
 
