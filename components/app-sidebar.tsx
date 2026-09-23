@@ -2,15 +2,16 @@
 
 import * as React from "react"
 import {
-  Heart,
-  Wallet,
-  BarChart3,
+  AudioWaveform,
+  BookOpen,
+  Bot,
+  Command,
+  Frame,
+  GalleryVerticalEnd,
+  Map,
+  PieChart,
   Settings2,
-  Users,
-  History,
-  Receipt,
-  LayoutDashboard,
-  UserCircle,
+  SquareTerminal,
 } from "lucide-react"
 
 import { NavMain } from "@/components/nav-main"
@@ -25,87 +26,90 @@ import {
   SidebarRail,
 } from "@/components/ui/sidebar"
 
+// This is sample data.
 const data = {
   user: {
-    name: "Chloe",
-    email: "chloe@raisechloe.com",
-    avatar: "/avatars/chloe.jpg",
+    name: "shadcn",
+    email: "m@example.com",
+    avatar: "/avatars/shadcn.jpg",
   },
   teams: [
     {
-      name: "Raise Chloe",
-      logo: Heart,
-      plan: "Premium",
+      name: "Acme Inc",
+      logo: GalleryVerticalEnd,
+      plan: "Enterprise",
+    },
+    {
+      name: "Acme Corp.",
+      logo: AudioWaveform,
+      plan: "Startup",
+    },
+    {
+      name: "Evil Corp.",
+      logo: Command,
+      plan: "Free",
     },
   ],
   navMain: [
     {
-      title: "About",
-      url: "/#about",
-      icon: UserCircle,
-      isActive: false,
-      items: [
-        {
-          title: "Chloe's Profile",
-          url: "/#about",
-        },
-      ],
-    },
-    {
-      title: "Donate",
-      url: "/donate",
-      icon: Heart,
+      title: "Playground",
+      url: "#",
+      icon: SquareTerminal,
       isActive: true,
       items: [
         {
-          title: "Quick Donate",
-          url: "/donate",
+          title: "History",
+          url: "#",
         },
         {
-          title: "Monthly Giving",
-          url: "/donate/monthly",
+          title: "Starred",
+          url: "#",
         },
         {
-          title: "One-Time Gift",
-          url: "/donate/onetime",
-        },
-      ],
-    },
-    {
-      title: "Transactions",
-      url: "/transactions",
-      icon: Receipt,
-      items: [
-        {
-          title: "All Donations",
-          url: "/transactions",
-        },
-        {
-          title: "My Donations",
-          url: "/transactions/my",
-        },
-        {
-          title: "Transparency Log",
-          url: "/transactions/log",
+          title: "Settings",
+          url: "#",
         },
       ],
     },
     {
-      title: "Dashboard",
-      url: "/dashboard",
-      icon: LayoutDashboard,
+      title: "Models",
+      url: "#",
+      icon: Bot,
       items: [
         {
-          title: "Overview",
-          url: "/dashboard",
+          title: "Genesis",
+          url: "#",
         },
         {
-          title: "Analytics",
-          url: "/dashboard/analytics",
+          title: "Explorer",
+          url: "#",
         },
         {
-          title: "Reports",
-          url: "/dashboard/reports",
+          title: "Quantum",
+          url: "#",
+        },
+      ],
+    },
+    {
+      title: "Documentation",
+      url: "#",
+      icon: BookOpen,
+      items: [
+        {
+          title: "Introduction",
+          url: "#",
+        },
+        {
+          title: "Get Started",
+          url: "#",
+        },
+        {
+          title: "Tutorials",
+          url: "#",
+        },
+        {
+          title: "Changelog",
+          url: "#",
         },
       ],
     },
@@ -115,15 +119,19 @@ const data = {
       icon: Settings2,
       items: [
         {
-          title: "Profile",
+          title: "General",
           url: "#",
         },
         {
-          title: "Payment Methods",
+          title: "Team",
           url: "#",
         },
         {
-          title: "Notifications",
+          title: "Billing",
+          url: "#",
+        },
+        {
+          title: "Limits",
           url: "#",
         },
       ],
@@ -131,19 +139,19 @@ const data = {
   ],
   projects: [
     {
-      name: "Donors",
-      url: "/transactions",
-      icon: Users,
-    },
-    {
-      name: "Analytics",
-      url: "/dashboard/analytics",
-      icon: BarChart3,
-    },
-    {
-      name: "Wallet",
+      name: "Design Engineering",
       url: "#",
-      icon: Wallet,
+      icon: Frame,
+    },
+    {
+      name: "Sales & Marketing",
+      url: "#",
+      icon: PieChart,
+    },
+    {
+      name: "Travel",
+      url: "#",
+      icon: Map,
     },
   ],
 }

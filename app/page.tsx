@@ -1,10 +1,14 @@
+"use client"
+
 import Link from "next/link";
 import Image from "next/image";
 import { Heart, Shield, TrendingUp, Users, Sparkles, Flower2, Calendar, Globe, Award, Target, Code } from "lucide-react";
 import { SmoothScrollLink } from "@/components/smooth-scroll-link";
 import { ScrollReveal } from "@/components/scroll-reveal";
+import { useLanguage } from "@/components/language-provider";
 
 export default function Home() {
+  const { t } = useLanguage()
   const birthDate = new Date("2003-02-03");
   const today = new Date();
   const age = today.getFullYear() - birthDate.getFullYear() - 
@@ -60,7 +64,7 @@ export default function Home() {
               Raise Chloe
             </h1>
             <p className="text-xl md:text-2xl text-gray-600 mb-12 max-w-2xl mx-auto leading-relaxed font-light">
-              Support Chloe (Nguyen Pham Khanh Chi) on her journey to become a Software Engineer KOL. Every contribution helps her achieve her dream in tech.
+              {t('heroDescription')}
             </p>
             <div className="flex flex-col sm:flex-row gap-5 justify-center items-center">
               <Link
@@ -68,7 +72,7 @@ export default function Home() {
                 className="inline-flex items-center gap-2 bg-gradient-to-r from-pink-500 to-rose-500 hover:from-pink-600 hover:to-rose-600 text-white px-10 py-5 rounded-full font-semibold text-lg transition-all hover:scale-105 shadow-xl shadow-pink-300/50 hover:shadow-2xl hover:shadow-pink-400/50"
               >
                 <Heart className="w-5 h-5 fill-current" />
-                Donate Now
+                {t('donateNow')}
               </Link>
               <SmoothScrollLink
                 href="#about"
@@ -163,7 +167,7 @@ export default function Home() {
               <div className="text-center mb-16">
                 <div className="inline-flex items-center gap-2 bg-white/80 backdrop-blur-sm text-pink-600 px-6 py-3 rounded-full text-sm font-medium mb-8 shadow-lg shadow-pink-200/50 border border-pink-200">
                   <Heart className="w-4 h-4 fill-pink-500" />
-                  About Chloe
+                  {t('aboutChloe')}
                   <Sparkles className="w-4 h-4" />
                 </div>
                 {/* Profile Picture */}
@@ -183,7 +187,7 @@ export default function Home() {
                   </div>
                 </div>
                 <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold tracking-tight mb-6 bg-gradient-to-br from-pink-600 via-rose-500 to-pink-400 bg-clip-text text-transparent drop-shadow-sm">
-                  Meet Chloe
+                  {t('herInformation')}
                 </h2>
                 <p className="text-xl md:text-2xl text-gray-600 mb-8 max-w-2xl mx-auto leading-relaxed font-light">
                   Nguyen Pham Khanh Chi • Vietnamese • {age} years old
@@ -199,7 +203,7 @@ export default function Home() {
                   <Heart className="w-8 h-8 text-pink-600 fill-pink-400" />
                 </div>
                 <h3 className="text-2xl font-bold mb-6 text-center bg-gradient-to-r from-pink-600 to-rose-500 bg-clip-text text-transparent">
-                  Personal Information
+                  {t('personalInformation')}
                 </h3>
                 <div className="space-y-4">
                   <div className="flex items-start gap-3">
@@ -245,7 +249,7 @@ export default function Home() {
                   <Award className="w-8 h-8 text-rose-600" />
                 </div>
                 <h3 className="text-2xl font-bold mb-6 text-center bg-gradient-to-r from-rose-600 to-pink-500 bg-clip-text text-transparent">
-                  Achievements
+                  {t('achievements')}
                 </h3>
                 <div className="space-y-4">
                   <div className="p-4 bg-white/80 rounded-xl border border-pink-100 shadow-sm">
@@ -300,12 +304,12 @@ export default function Home() {
                   </div>
                 </div>
                 <div className="mt-10">
-                  <Link
+                    <Link
                     href="/donate"
                     className="inline-flex items-center gap-3 bg-white text-pink-600 hover:bg-pink-50 px-10 py-4 rounded-full font-bold text-lg transition-all hover:scale-105 shadow-2xl hover:shadow-3xl border-2 border-white/20"
                   >
                     <Heart className="w-5 h-5 fill-pink-500" />
-                    Support Her Journey
+                    {t('supportShort')}
                   </Link>
                 </div>
               </div>
@@ -323,10 +327,10 @@ export default function Home() {
         <div className="container mx-auto px-4 text-center relative z-10">
           <div className="inline-flex items-center gap-2 bg-white/20 backdrop-blur-sm px-4 py-2 rounded-full text-sm font-medium mb-8">
             <Sparkles className="w-4 h-4" />
-            Join the movement
+            {t('joinMovement')}
           </div>
           <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold mb-6 text-white drop-shadow-lg">
-            Ready to Make a Difference?
+            {t('readyTitle')}
           </h2>
           <p className="text-xl md:text-2xl mb-12 text-pink-100 max-w-2xl mx-auto leading-relaxed">
             Join hundreds of donors supporting Chloe's journey today. Your generosity creates real impact.
@@ -336,7 +340,7 @@ export default function Home() {
             className="inline-flex items-center gap-3 bg-white text-pink-600 hover:bg-pink-50 px-12 py-5 rounded-full font-bold text-xl transition-all hover:scale-105 shadow-2xl hover:shadow-3xl border-2 border-white/20"
           >
             <Heart className="w-6 h-6 fill-pink-500" />
-            Start Donating Today
+            {t('startDonating')}
           </Link>
           <p className="mt-8 text-pink-200 text-sm">
             No hidden fees. 100% transparent. Real impact.

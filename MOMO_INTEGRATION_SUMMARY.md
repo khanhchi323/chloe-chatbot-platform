@@ -192,3 +192,4 @@ NEXT_PUBLIC_BASE_URL=http://localhost:3005
 - Analytics dashboard
 - Multi-currency support
 
+

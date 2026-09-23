@@ -1,7 +1,7 @@
 const LogInPage = () => {
     const p = 50;
     return ( 
-        <h1>Chloe Chatbot Platform {p}</h1>
+        <h1>Chloe’s world ✨ {p}</h1>
 
      );
 }
